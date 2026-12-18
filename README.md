@@ -95,7 +95,7 @@ socketio-chat-app/
             └── ChatRoom.jsx
 ```
 
-## Possible improvements
+## Possible improvements (Future)
 
 - Chat rooms or private messages
 - Save message history in a database (for example MySQL or MongoDB)
